@@ -7,21 +7,15 @@ import { ServicesCreativeServiceTitle } from "@/sections/ServicesCreativeService
 import dataAgency from "@/content/Agency.json";
 import dataNavigation from "@/content/Navigation.json";
 
-import dataTeam from "@/content/Team.json";
 export const metadata = {
-  title: "Branding & Ad Creative, Lincolnshire | Ziggloom",
+  title: "Branding and Ad Creative | Ziggloom",
   description:
-    "Branding and ad creative made in-house in Lincolnshire: logos, copywriting, and static and video ads made from your own photos and products, in every ratio.",
+    "Brand identities, logos, copywriting and advertising creative built around your products, audience and channels.",
 };
 export default function Page() {
   return (
     <>
-      <HeaderBar
-        nav={dataNavigation}
-        site={dataAgency}
-        projectCount={7}
-        brandMark="™"
-      />
+      <HeaderBar nav={dataNavigation} site={dataAgency} />
       <main id="main" className="v3 flex-1">
         <ServicesCreativeServiceTitle />
         <ServicesCreativePricing />
@@ -162,7 +156,7 @@ export default function Page() {
             </div>
           </section>
         </div>
-        <ContactForm site={dataAgency} founders={dataTeam} />
+        <ContactForm site={dataAgency} />
       </main>
       <Footer />
     </>

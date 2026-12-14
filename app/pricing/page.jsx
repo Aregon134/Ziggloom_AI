@@ -9,21 +9,15 @@ import { PricingPricingTitle } from "@/sections/PricingPricingTitle";
 import dataAgency from "@/content/Agency.json";
 import dataNavigation from "@/content/Navigation.json";
 
-import dataTeam from "@/content/Team.json";
 export const metadata = {
-  title: "Web Design Prices & Plans, Grimsby | Ziggloom",
+  title: "Web Design Prices & Plans | Ziggloom",
   description:
     "Fixed-price websites from £500 and monthly plans from £200. Taxes confirmed in your proposal. Larger projects, systems and automation are scoped to your business.",
 };
 export default function Page() {
   return (
     <>
-      <HeaderBar
-        nav={dataNavigation}
-        site={dataAgency}
-        projectCount={7}
-        brandMark="™"
-      />
+      <HeaderBar nav={dataNavigation} site={dataAgency} />
       <main id="main" className="v3 flex-1">
         <PricingPricingTitle />
         <span id="builds" aria-hidden="true" className="block scroll-mt-10" />
@@ -330,7 +324,7 @@ export default function Page() {
             </div>
           </section>
         </div>
-        <ContactForm site={dataAgency} founders={dataTeam} />
+        <ContactForm site={dataAgency} />
       </main>
       <Footer />
     </>

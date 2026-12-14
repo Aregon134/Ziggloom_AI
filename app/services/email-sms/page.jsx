@@ -7,21 +7,15 @@ import { ServicesEmailSmsServiceTitle } from "@/sections/ServicesEmailSmsService
 import dataAgency from "@/content/Agency.json";
 import dataNavigation from "@/content/Navigation.json";
 
-import dataTeam from "@/content/Team.json";
 export const metadata = {
-  title: "Email & SMS Marketing, Lincolnshire | Ziggloom",
+  title: "Email and SMS Marketing | Ziggloom",
   description:
-    "Email and SMS marketing for Lincolnshire businesses: lifecycle flows and campaigns designed to match your site, with compliance handled properly.",
+    "Welcome new customers, follow up after purchases and bring shoppers back with email and SMS campaigns.",
 };
 export default function Page() {
   return (
     <>
-      <HeaderBar
-        nav={dataNavigation}
-        site={dataAgency}
-        projectCount={7}
-        brandMark="™"
-      />
+      <HeaderBar nav={dataNavigation} site={dataAgency} />
       <main id="main" className="v3 flex-1">
         <ServicesEmailSmsServiceTitle />
         <ServicesEmailSmsPricing />
@@ -162,7 +156,7 @@ export default function Page() {
             </div>
           </section>
         </div>
-        <ContactForm site={dataAgency} founders={dataTeam} />
+        <ContactForm site={dataAgency} />
       </main>
       <Footer />
     </>

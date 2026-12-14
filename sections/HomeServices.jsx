@@ -52,9 +52,8 @@ export function HomeServices() {
                 className="max-w-[30ch] text-[1.0625rem] leading-[1.45] tracking-[-0.02em] lg:col-span-3 lg:pb-3 text-ink-1000/60"
               >
                 <p>
-                  Design, build and the systems behind them, for businesses in
-                  your local market and beyond. Clear, fixed prices, agreed in
-                  writing.
+                  Choose a new website, an online shop or help with the work
+                  that follows a sale. We agree the scope and price in writing.
                 </p>
               </div>
             </div>

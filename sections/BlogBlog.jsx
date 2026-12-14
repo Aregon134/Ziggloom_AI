@@ -560,8 +560,8 @@ export function BlogBlog() {
                   Got a question we haven’t answered?
                 </span>
                 <span className="pill mt-5 inline-flex h-[30px] items-center gap-5 rounded-full bg-ink-1000 pl-3 pr-[11px] text-[0.75rem] font-semibold tracking-[-0.04em] text-[#0a0a0a]">
-                  <span className="pill-roll" data-label="Ask the founders">
-                    <span>Ask the founders</span>
+                  <span className="pill-roll" data-label="Ask Ziggloom">
+                    <span>Ask Ziggloom</span>
                   </span>
                   <span
                     aria-hidden="true"

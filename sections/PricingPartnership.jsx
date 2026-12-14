@@ -1,5 +1,4 @@
 import agency from "@/content/Agency.json";
-import Image from "next/image";
 export function PricingPartnership() {
   return (
     <>
@@ -51,36 +50,12 @@ export function PricingPartnership() {
                 {", "}rather than a one-off build.
               </span>
             </p>
-            <div className="flex items-center gap-3.5 lg:self-start lg:justify-self-end">
-              <span className="flex">
-                <Image
-                  src="/images/founders/avatar-bradley-hoxha.2026-10-28.webp"
-                  alt=""
-                  width={42}
-                  height={42}
-                  sizes="42px"
-                  quality={90}
-                  className="size-[42px] rounded-full object-cover ring-2 ring-[#111] "
-                />
-                <Image
-                  src="/images/founders/avatar-shaun-padley.webp"
-                  alt=""
-                  width={42}
-                  height={42}
-                  sizes="42px"
-                  quality={90}
-                  className="size-[42px] rounded-full object-cover ring-2 ring-[#111] -ml-3"
-                />
-              </span>
-              <span>
-                <span className="block text-[0.8125rem] font-medium leading-[1.4] tracking-[-0.04em] lg:text-[1rem]">
-                  {"Studio & Systems"}
-                </span>
-                <span className="block text-[0.75rem] font-medium leading-[1.3] tracking-[-0.04em] text-ink-1000/60 lg:text-[0.875rem]">
-                  The founders, on every partnership
-                </span>
-              </span>
-            </div>
+            <a
+              className="text-base underline underline-offset-4 lg:justify-self-end"
+              href="/#contact"
+            >
+              Discuss a partnership
+            </a>
           </div>
           <ul className="mt-10 grid gap-1 sm:grid-cols-2 lg:mt-20 lg:grid-cols-4">
             <li className="flex flex-col justify-between gap-4 rounded-[14px] bg-ink-1000/[0.04] p-6 lg:min-h-[240px] lg:gap-8 lg:rounded-[18px] lg:p-[30px]">

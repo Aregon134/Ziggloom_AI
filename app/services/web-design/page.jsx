@@ -7,21 +7,15 @@ import { ServicesWebDesignServiceTitle } from "@/sections/ServicesWebDesignServi
 import dataAgency from "@/content/Agency.json";
 import dataNavigation from "@/content/Navigation.json";
 
-import dataTeam from "@/content/Team.json";
 export const metadata = {
-  title: "Web Design & Build in Grimsby | Ziggloom",
+  title: "Website Design and Development | Ziggloom",
   description:
-    "Custom-designed websites, never templates, custom-built in Next.js by a founder-led agency in Grimsby. Clear, fixed prices for defined services.",
+    "Explore custom Next.js websites from Ziggloom. Compare packages, see client work and plan a new website or redesign.",
 };
 export default function Page() {
   return (
     <>
-      <HeaderBar
-        nav={dataNavigation}
-        site={dataAgency}
-        projectCount={7}
-        brandMark="™"
-      />
+      <HeaderBar nav={dataNavigation} site={dataAgency} />
       <main id="main" className="v3 flex-1">
         <ServicesWebDesignServiceTitle />
         <ServicesWebDesignPricing />
@@ -144,18 +138,18 @@ export default function Page() {
               <ul className="mt-4 grid gap-3">
                 <li>
                   <a
-                    href="/web-design-grimsby"
+                    href="/services/shopify/"
                     className="text-[1rem] font-medium tracking-[-0.04em] underline decoration-ink-0/25 underline-offset-[4px] transition-colors duration-200 hover:decoration-ink-0 lg:text-[1.125rem]"
                   >
-                    Web design in Grimsby
+                    Shopify design and development
                   </a>
                 </li>
                 <li>
                   <a
-                    href="/portfolio/b-boutique"
+                    href="/portfolio/the-phone-cart/"
                     className="text-[1rem] font-medium tracking-[-0.04em] underline decoration-ink-0/25 underline-offset-[4px] transition-colors duration-200 hover:decoration-ink-0 lg:text-[1.125rem]"
                   >
-                    The B Boutique case study
+                    The Phone Cart project
                   </a>
                 </li>
                 <li>
@@ -170,7 +164,7 @@ export default function Page() {
             </div>
           </section>
         </div>
-        <ContactForm site={dataAgency} founders={dataTeam} />
+        <ContactForm site={dataAgency} />
       </main>
       <Footer />
     </>

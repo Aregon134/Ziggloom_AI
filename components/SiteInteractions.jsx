@@ -1,25 +1,10 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect } from "react";
 import { usePathname } from "next/navigation";
 import agency from "@/content/Agency.json";
 export function SiteInteractions() {
   const pathname = usePathname();
-  const [open, setOpen] = useState(false);
-  const trigger = useRef(null);
-  const panel = useRef(null);
-  useEffect(() => {
-    if (!open) return;
-    panel.current?.querySelector("a")?.focus();
-    function escape(event) {
-      if (event.key === "Escape") {
-        setOpen(false);
-        trigger.current?.focus();
-      }
-    }
-    document.addEventListener("keydown", escape);
-    return () => document.removeEventListener("keydown", escape);
-  }, [open]);
   useEffect(() => {
     let curtain;
     function reset() {
@@ -46,7 +31,6 @@ export function SiteInteractions() {
         !["https:", "http:"].includes(next.protocol)
       )
         return;
-      setOpen(false);
       if (
         next.pathname.replace(/\/$/, "") ===
           location.pathname.replace(/\/$/, "") ||
@@ -76,7 +60,7 @@ export function SiteInteractions() {
             },
           ],
           {
-            duration: 580,
+            duration: 260,
             easing: "cubic-bezier(.65,0,.35,1)",
             fill: "both",
           },
@@ -92,41 +76,5 @@ export function SiteInteractions() {
       reset();
     };
   }, [pathname]);
-  return (
-    <>
-      {open && (
-        <aside
-          ref={panel}
-          id="zg-guide"
-          aria-label="Ziggloom guide"
-          className="zg-guide"
-        >
-          <strong>Explore Ziggloom</strong>
-          <a href="/services/">Our services</a>
-          <a href="/pricing/">Project pricing</a>
-          <a href="/faq/">Common questions</a>
-          <a href="/#contact">Discuss a project</a>
-          <button
-            type="button"
-            onClick={() => {
-              setOpen(false);
-              trigger.current?.focus();
-            }}
-          >
-            Close
-          </button>
-        </aside>
-      )}
-      <button
-        ref={trigger}
-        className="zg-guide-trigger"
-        aria-expanded={open}
-        aria-controls="zg-guide"
-        type="button"
-        onClick={() => setOpen(!open)}
-      >
-        Studio guide
-      </button>
-    </>
-  );
+  return null;
 }
