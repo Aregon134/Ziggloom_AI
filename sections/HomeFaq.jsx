@@ -43,7 +43,7 @@ export function HomeFaq() {
                   }
                 >
                   <h3 className="text-[0.9375rem] font-medium leading-[1.3] tracking-[-0.04em] lg:text-[1.125rem]">
-                    How much does a website cost in Grimsby?
+                    How much does a website cost?
                   </h3>
                   <span
                     aria-hidden="true"

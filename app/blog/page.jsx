@@ -6,17 +6,12 @@ import dataNavigation from "@/content/Navigation.json";
 export const metadata = {
   title: "Web Design, SEO & AI Blog | Ziggloom",
   description:
-    "Plain answers on websites, SEO, AI search and automation for people running a business in Lincolnshire and beyond, from the studio team of Ziggloom.",
+    "Plain answers on websites, SEO, AI search and automation for people running a business online, from Ziggloom.",
 };
 export default function Page() {
   return (
     <>
-      <HeaderBar
-        nav={dataNavigation}
-        site={dataAgency}
-        projectCount={7}
-        brandMark="™"
-      />
+      <HeaderBar nav={dataNavigation} site={dataAgency} />
       <main id="main" className="v3 flex-1">
         <BlogBlog />
       </main>

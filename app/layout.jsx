@@ -3,6 +3,7 @@ import "@/styles/fonts.css";
 import "@/styles/theme.css";
 import "@/styles/display-fonts.css";
 import "@/styles/identity.css";
+import "@/styles/projects.css";
 import { RevealObserver } from "@/components/RevealObserver";
 import { SiteInteractions } from "@/components/SiteInteractions";
 export const metadata = {

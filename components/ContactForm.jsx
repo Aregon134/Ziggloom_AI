@@ -1,7 +1,6 @@
 "use client";
 
 import * as SmokeCanvasModule from "./SmokeCanvas";
-import * as FounderCardModule from "./FounderCard";
 import * as React from "react";
 function Elementl({ id: e, show, children }) {
   return (
@@ -14,9 +13,8 @@ function Elementl({ id: e, show, children }) {
     </p>
   );
 }
-export const ContactForm = function ({ site, founders }) {
-  let [c, d] = React.useState("idle"),
-    [detailsOpen, setDetailsOpen] = React.useState(false),
+export const ContactForm = function ({ site }) {
+  let [detailsOpen, setDetailsOpen] = React.useState(false),
     detailsButton = React.useRef(null),
     detailsPanel = React.useRef(null),
     closeDetails = () => {
@@ -78,7 +76,7 @@ export const ContactForm = function ({ site, founders }) {
     const form = event.currentTarget;
     if (!form.reportValidity()) return;
     const fields = Array.from(new FormData(form)).filter(
-      ([key, value]) => value && key !== "website",
+      ([key, value]) => value && key !== "company-website",
     );
     const body = fields
       .map(([label, value]) => label + ": " + value)
@@ -88,7 +86,7 @@ export const ContactForm = function ({ site, founders }) {
       site.email +
       "?subject=Project%20enquiry&body=" +
       encodeURIComponent(body);
-    setMessage("Review and send your enquiry in your email app.");
+    setMessage(`If no draft opens, email ${site.email} directly.`);
   }
   let inputClass =
       "field-fill mt-2 block w-full min-h-[58px] rounded-[10px] bg-ink-950 px-4 py-4 text-[1rem] font-medium tracking-[-0.04em] text-ink-0 placeholder:text-ink-0/45 lg:text-[1.125rem]",
@@ -251,7 +249,7 @@ export const ContactForm = function ({ site, founders }) {
                         required={
                           prefersContact("phone") || !contactProvided.email
                         }
-                        pattern="[0-9+\\(\\)\\s\\-]{7,20}"
+                        pattern={String.raw`[0-9+\(\)\s\-]{7,20}`}
                         maxLength={20}
                         autoComplete="tel"
                         aria-invalid={invalidFields.phone || void 0}
@@ -333,7 +331,7 @@ export const ContactForm = function ({ site, founders }) {
                   </button>
                   <p className="text-[0.75rem] leading-relaxed text-ink-0/60">
                     {
-                      "We use what you send here to reply to you, and nothing else. No mailing list, no third parties."
+                      "This opens a draft in your email app. Send it there to reach us."
                     }{" "}
                     <a
                       href="/legal/privacy"
@@ -345,10 +343,9 @@ export const ContactForm = function ({ site, founders }) {
                   </p>
                   <button
                     type="submit"
-                    disabled={"sending" === c || "sent" === c}
                     className="btn-sweep flex h-[58px] w-full items-center justify-center rounded-full bg-[#0a0a0a] text-[1rem] font-semibold tracking-[-0.04em] text-ink-1000 disabled:pointer-events-none disabled:opacity-50 lg:text-[1.125rem]"
                   >
-                    {"sending" === c ? "Sending…" : "Open email draft"}
+                    Open email draft
                   </button>
                   <p
                     aria-live="polite"
@@ -394,7 +391,7 @@ export const ContactForm = function ({ site, founders }) {
                     {renderField(
                       "business",
                       "What does your business do?",
-                      "A bridal boutique in Grimsby",
+                      "An online accessories shop",
                     )}
                     <fieldset>
                       <legend className={`mb-3 ${labelClass}`}>
@@ -472,8 +469,8 @@ export const ContactForm = function ({ site, founders }) {
             <ul className="mt-8 grid grid-cols-2 gap-x-4 border-t border-ink-1000/15 pt-8 lg:mt-16 lg:gap-x-1 lg:pt-16">
               {[
                 {
-                  title: "Quick response.",
-                  body: "We reply within 1 working day and book a call at a time that suits you.",
+                  title: "First call.",
+                  body: "We’ll review your brief and suggest a time to discuss it.",
                   icon: "M4 15a8 8 0 1 1 16 0M12 15l4.5-4.5M7 18h10",
                 },
                 {
@@ -504,13 +501,11 @@ export const ContactForm = function ({ site, founders }) {
                 </li>
               ))}
             </ul>
-            <div className="mt-10 w-full max-w-[410px] lg:mt-[110px]">
-              <FounderCardModule.FounderCard
-                founders={founders}
-                bookingUrl={site.bookingUrl}
-                brand={`Ziggloom${site.brandMark}`}
-              />
-            </div>
+            <p className="zg-contact mt-10">
+              Prefer to email us directly?
+              <br />
+              <a href={`mailto:${site.email}`}>{site.email}</a>
+            </p>
             <p className="mt-10 text-[0.75rem] font-medium tracking-[-0.04em] text-ink-1000 lg:hidden">
               {"© "}
               {M} {site.name}

@@ -421,7 +421,7 @@ export function PricingPricingFaq() {
                 </summary>
                 <div className="faq-answer px-5 pb-5 lg:px-[26px] lg:pb-[26px]">
                   <p className="max-w-[62ch] text-[0.8125rem] font-medium leading-[1.4] tracking-[-0.04em] text-ink-0/60 lg:text-[0.9375rem]">
-                    Taxes confirmed in your proposal. We’re not VAT registered.
+                    We confirm any applicable taxes in your written proposal.
                   </p>
                 </div>
               </details>

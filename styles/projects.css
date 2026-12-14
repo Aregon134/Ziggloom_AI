@@ -1,0 +1,562 @@
+/* Shared typography and actions for the portfolio and its entry points. */
+.zg-paper,
+.zg-footer {
+  --pad: clamp(1.25rem, 3vw, 4rem);
+  padding-inline: var(--pad);
+  background: #f5f5f5;
+  color: #101010;
+  letter-spacing: -0.04em;
+}
+.zg-paper > *,
+.zg-footer > * {
+  max-width: 1720px;
+  margin-inline: auto;
+}
+.zg-actions,
+.zg-index-head,
+.zg-case-intro,
+.zg-next,
+.zg-legal {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem 1.65rem;
+}
+.zg-pill,
+.zg-link,
+.zg-back {
+  display: inline-flex;
+  gap: 0.65em;
+  align-items: center;
+  min-height: 44px;
+  font-size: 1rem;
+  letter-spacing: -0.035em;
+  font-weight: 600;
+  line-height: 1.2;
+  transition:
+    background 0.2s,
+    color 0.2s,
+    transform 0.2s;
+}
+.zg-pill {
+  background: #101010;
+  color: white;
+  border-radius: 2rem;
+  padding: 0.9rem 1.45rem;
+  gap: 1.35em;
+}
+.zg-link {
+  text-decoration: underline;
+  text-underline-offset: 0.27em;
+  text-decoration-thickness: 1px;
+}
+.zg-back:hover,
+.zg-link:hover {
+  color: #b11631;
+}
+.zg-pill:is(:hover, :focus-visible) {
+  background: #ba1532;
+  color: white;
+}
+:is(.zg-paper, .zg-footer, .home-hero, .zg-contact) a:focus-visible {
+  outline: 3px solid #ee324b;
+  outline-offset: 5px;
+}
+.zg-feature {
+  padding-block: clamp(4rem, 8vw, 9rem);
+  scroll-margin-top: 60px;
+}
+.zg-index,
+.zg-case {
+  padding-block: clamp(6rem, 7.4vw, 9rem) clamp(3rem, 7vw, 8rem);
+}
+.zg-index-head,
+.zg-case-intro,
+.zg-next {
+  justify-content: space-between;
+}
+.zg-index-head {
+  align-items: end;
+  margin-bottom: clamp(1.6rem, 3.6vw, 4rem);
+}
+.zg-index-head h1,
+.zg-case-head h1,
+.zg-project h2,
+.zg-story h2,
+.zg-next h2 {
+  font-weight: 600;
+  line-height: 0.96;
+  letter-spacing: -0.06em;
+  text-wrap: balance;
+}
+.zg-index-head h1,
+.zg-case-head h1 {
+  font-size: clamp(4rem, 9.8vw, 11.6rem);
+}
+.zg-index-head h1 span,
+.zg-case-head h1 span {
+  color: #e52540;
+}
+.zg-project {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: clamp(2.25rem, 6.5vw, 8.25rem);
+  align-items: center;
+}
+.zg-project + .zg-project {
+  margin-top: 5rem;
+}
+.zg-project-cover {
+  display: block;
+  border-radius: clamp(1rem, 1.8vw, 2rem);
+  overflow: hidden;
+  background: #37122a;
+}
+.zg-project-cover img {
+  width: 100%;
+  aspect-ratio: 1.14;
+  height: auto;
+  object-fit: cover;
+  object-position: 50% 0;
+}
+.zg-project-info {
+  display: grid;
+  justify-items: start;
+  gap: clamp(1.35rem, 2.65vw, 3.3rem);
+}
+.zg-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-size: 0.97rem;
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+.zg-eyebrow::before {
+  content: "";
+  width: 0.65rem;
+  height: 0.65rem;
+  background: #e52540;
+  border-radius: 50%;
+}
+.zg-project h2 {
+  font-size: clamp(3.4rem, 6.7vw, 8rem);
+  max-width: 8ch;
+}
+.zg-summary,
+.zg-story p,
+.zg-case-intro > p {
+  font-size: clamp(1.15rem, 1.56vw, 1.9rem);
+  line-height: 1.36;
+  max-width: 35ch;
+  text-wrap: pretty;
+}
+.zg-summary,
+.zg-story p {
+  color: #494949;
+  margin-top: 1.2rem;
+}
+.zg-discipline {
+  border-top: 1px solid #0003;
+  width: 100%;
+  padding-top: 1.1rem;
+  font-weight: 500;
+  font-size: clamp(0.94rem, 1.16vw, 1.4rem);
+  letter-spacing: -0.03em;
+}
+.zg-discipline span {
+  color: #777;
+  padding-inline: 0.35em;
+}
+.zg-case-head {
+  margin-top: clamp(1rem, 1.6vw, 2.3rem);
+}
+.zg-case-head h1 {
+  margin-block: 1.2rem clamp(1.7rem, 3vw, 3rem);
+  font-size: clamp(3rem, 10.9vw, 12.5rem);
+}
+.zg-case-intro > p {
+  max-width: 45ch;
+}
+.zg-case-intro {
+  margin-bottom: clamp(2.5rem, 4vw, 5rem);
+}
+.zg-stage {
+  position: relative;
+  aspect-ratio: 1.82;
+  background:
+    radial-gradient(ellipse at 77% 95%, #d47e91, transparent 54%),
+    linear-gradient(135deg, #f0bfc3, #fbe5da 56%, #fba0b8);
+  border-radius: clamp(1rem, 1.8vw, 2rem);
+  overflow: hidden;
+  isolation: isolate;
+  container-type: inline-size;
+}
+.zg-desktop,
+.zg-mobile {
+  position: absolute;
+  overflow: hidden;
+  box-shadow:
+    0 3cqw 5cqw -2cqw #38122275,
+    0 0.6cqw 1cqw #441c2b21;
+}
+.zg-stage img {
+  display: block;
+  width: 100%;
+}
+.zg-desktop {
+  width: 73%;
+  left: 8%;
+  top: 13%;
+  border-radius: 1.1cqw;
+  background: #fff;
+}
+.zg-desktop > div {
+  height: 3.1cqw;
+  display: flex;
+  align-items: center;
+  padding: 0 1.15cqw;
+  gap: 0.42cqw;
+  color: #363636;
+}
+.zg-desktop i {
+  width: 0.68cqw;
+  height: 0.68cqw;
+  border-radius: 50%;
+  background: #ccc;
+}
+.zg-desktop span {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ededed;
+  border-radius: 0.55cqw;
+  font: 500 1cqw/1.9 var(--font-sans);
+  letter-spacing: 0;
+  text-align: center;
+  width: 39%;
+}
+.zg-mobile {
+  width: 20%;
+  right: 8%;
+  bottom: 8%;
+  border: 0.58cqw solid #151515;
+  border-radius: 2.35cqw;
+  background: #232832;
+  padding-block: 1.25cqw;
+}
+.zg-mobile::before {
+  content: "";
+  width: 23%;
+  height: 0.5cqw;
+  background: #111;
+  border-radius: 1cqw;
+  position: absolute;
+  top: 0.55cqw;
+  left: 38.5%;
+}
+.zg-case figcaption {
+  font-size: 0.875rem;
+  color: #595959;
+  letter-spacing: -0.02em;
+  margin-top: 0.85rem;
+}
+.zg-facts {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr 0.55fr;
+  gap: 1.75rem;
+  margin-block: clamp(2.8rem, 6vw, 7.5rem);
+  padding-block: 1.75rem;
+  border-block: 1px solid #0003;
+}
+.zg-facts dt {
+  font-size: 0.95rem;
+  letter-spacing: -0.02em;
+  color: #555;
+}
+.zg-facts dd {
+  margin-top: 0.55rem;
+  font-weight: 550;
+  font-size: clamp(1.2rem, 1.8vw, 2.1rem);
+  line-height: 1.17;
+}
+.zg-story {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  align-items: center;
+  gap: 6vw;
+}
+.zg-story h2,
+.zg-next h2 {
+  font-size: clamp(2.9rem, 5.2vw, 6.6rem);
+}
+.zg-story h2 {
+  max-width: 13ch;
+}
+.zg-story p {
+  max-width: 43ch;
+  font-size: clamp(1.06rem, 1.4vw, 1.6rem);
+  line-height: 1.48;
+  letter-spacing: -0.028em;
+}
+.zg-story .zg-link,
+.zg-about .zg-actions {
+  margin-top: 1.2rem;
+}
+.zg-story img {
+  width: 100%;
+  max-width: 650px;
+  height: auto;
+  border-radius: 1.25rem;
+}
+.zg-next {
+  border-top: 1px solid #0003;
+  margin-top: clamp(3rem, 7vw, 9rem);
+  padding-top: clamp(3rem, 6vw, 7rem);
+}
+.zg-about {
+  border-top: 1px solid #0003;
+  padding-top: 3rem;
+  align-items: start;
+}
+.zg-about .zg-link,
+.zg-about p:first-child {
+  margin-top: 0;
+}
+.zg-footer {
+  background: #101010;
+  color: white;
+  padding-block: clamp(3rem, 6vw, 6rem) 2rem;
+}
+.zg-foot-top {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+.zg-foot-top p {
+  font-size: 1.15rem;
+  color: #ccc;
+}
+.zg-foot-top .zg-link {
+  font-size: clamp(1.22rem, 2.75vw, 3.35rem);
+  letter-spacing: -0.055em;
+}
+.zg-foot-top nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 2rem;
+}
+.zg-foot-top nav a,
+.zg-legal a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.zg-footer a:hover {
+  color: #ff687c;
+}
+.zg-signature {
+  position: relative;
+  font: 400 min(14.3vw, 17rem)/1 var(--font-cal);
+  letter-spacing: -0.07em;
+  margin-block: clamp(2.4rem, 4vw, 5rem) clamp(3.3rem, 5vw, 6rem);
+}
+.zg-signature span {
+  position: absolute;
+  bottom: -0.2em;
+  left: 32%;
+  font: 400 min(4.7vw, 5.6rem)/1 var(--font-script);
+  color: #ff4058;
+  letter-spacing: 0;
+  white-space: nowrap;
+}
+.zg-legal {
+  padding-top: 1.5rem;
+  border-top: 1px solid #ffffff40;
+  font-size: 0.9rem;
+  letter-spacing: -0.025em;
+  color: #ddd;
+}
+.zg-legal p {
+  margin-right: auto;
+}
+.zg-hero-base {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 2.5rem;
+  margin-top: auto;
+  padding-top: 4rem;
+}
+.zg-hero-base h1 {
+  max-width: 28ch;
+  font-size: clamp(1.45rem, 2.15vw, 2.75rem);
+  line-height: 1.1;
+  letter-spacing: -0.047em;
+  font-weight: 500;
+  text-wrap: pretty;
+}
+.zg-hero-base h1 span {
+  color: #d0d0d0;
+}
+.zg-hero-base .zg-actions {
+  margin-top: 1.6rem;
+}
+.zg-hero-base .zg-pill {
+  background: white;
+  color: #121212;
+}
+.zg-hero-base .zg-pill:hover {
+  background: #ff526a;
+}
+.zg-hero-base .zg-link:hover {
+  color: #ff8b9a;
+}
+.zg-teaser {
+  display: flex;
+  align-items: center;
+  width: min(28vw, 340px);
+  gap: 1.1rem;
+  background: #fff;
+  color: #101010;
+  padding: 0.44rem 1.25rem 0.44rem 0.44rem;
+  border-radius: 1.1rem;
+}
+.zg-teaser img {
+  width: 31%;
+  aspect-ratio: 1;
+  border-radius: 0.8rem;
+}
+.zg-teaser small {
+  display: block;
+  color: #555;
+  font-size: 0.875rem;
+  margin-bottom: 0.24rem;
+  letter-spacing: -0.025em;
+}
+.zg-teaser strong {
+  font-size: clamp(1rem, 1.42vw, 1.55rem);
+  line-height: 1.07;
+  letter-spacing: -0.05em;
+}
+.zg-contact {
+  font-size: clamp(1rem, 1.8vw, 1.8rem);
+  letter-spacing: -0.04em;
+}
+.zg-contact a {
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .zg-project-cover img,
+  .zg-teaser {
+    transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  .zg-teaser:hover {
+    transform: translateY(-4px);
+  }
+  .zg-project-cover:hover img {
+    transform: scale(1.045);
+  }
+}
+@media (max-width: 1023px) {
+  .zg-project {
+    gap: 2rem;
+    grid-template-columns: 1fr 1fr;
+  }
+  .zg-teaser {
+    width: min(100%, 320px);
+  }
+  .zg-case-intro > p {
+    max-width: 52ch;
+  }
+  .zg-project-info {
+    gap: 1.45rem;
+  }
+  .zg-project-cover img {
+    aspect-ratio: 0.85;
+  }
+  .zg-facts {
+    grid-template-columns: 1fr 1fr 0.5fr;
+  }
+}
+@media (max-width: 767px) {
+  .zg-project,
+  .zg-story,
+  .zg-foot-top {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .zg-hero-base {
+    flex-direction: column;
+    align-items: start;
+    padding-top: 2.4rem;
+  }
+  .zg-hero-base h1 {
+    max-width: 30ch;
+  }
+  .zg-hero-base .zg-actions {
+    margin-top: 1.2rem;
+  }
+  .zg-teaser {
+    width: min(100%, 400px);
+  }
+  .zg-teaser img {
+    width: 25%;
+  }
+  .zg-teaser strong {
+    font-size: 1.25rem;
+  }
+  .zg-index-head {
+    gap: 0.25rem 1.5rem;
+  }
+  .zg-project-cover img {
+    aspect-ratio: 1.12;
+  }
+  .zg-project-info {
+    gap: 1.25rem;
+  }
+  .zg-project h2 {
+    max-width: none;
+    font-size: clamp(2.5rem, 11.2vw, 4.8rem);
+  }
+  .zg-actions {
+    gap: 0.65rem 1.1rem;
+  }
+  .zg-actions :is(.zg-link, .zg-pill) {
+    font-size: 0.94rem;
+  }
+  .zg-pill {
+    padding: 0.85rem 1.1rem;
+    gap: 0.8rem;
+  }
+  .zg-summary {
+    margin-top: 0.9rem;
+  }
+  .zg-story {
+    gap: 2rem;
+  }
+  .zg-facts {
+    grid-template-columns: 1fr;
+    gap: 1.4rem;
+  }
+  .zg-facts dd {
+    margin-top: 0.2rem;
+  }
+  .zg-legal p {
+    width: 100%;
+  }
+  .zg-stage {
+    aspect-ratio: 1.32;
+  }
+  .zg-desktop {
+    width: 91%;
+    left: 4.5%;
+    top: 11%;
+  }
+  .zg-mobile {
+    right: 9%;
+    bottom: 6%;
+    width: 25%;
+  }
+}

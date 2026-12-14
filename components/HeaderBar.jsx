@@ -1,6 +1,7 @@
 "use client";
 
 import agency from "@/content/Agency.json";
+import projects from "@/content/PortfolioItems.json";
 import * as React from "react";
 import * as Navigation from "next/navigation";
 import { Fragment } from "react";
@@ -9,10 +10,10 @@ function HeaderContact({ site, className: t = "" }) {
   return (
     <div className={`grid ${t}`}>
       <a
-        href={site.phoneHref}
+        href={site.bookingUrl}
         className="inline-flex min-h-6 items-center text-[1.125rem] font-medium leading-[1.2] tracking-[-0.04em] transition-opacity duration-200 hover:opacity-60"
       >
-        {site.phone}
+        Request a call
       </a>
       <a
         href={`mailto:${site.email}`}
@@ -25,7 +26,7 @@ function HeaderContact({ site, className: t = "" }) {
           <span className="absolute h-2 w-0.5 bg-ink-1000" />
           <span className="absolute h-0.5 w-2 bg-ink-1000" />
         </span>
-        <span className="relative whitespace-nowrap pb-[3px] text-[min(1.625rem,calc((100vw-4.5rem)/14.2))] font-semibold leading-[1.15] tracking-[-0.05em] lg:text-[2.125rem]">
+        <span className="relative whitespace-nowrap pb-[3px] text-[min(1.625rem,calc((100vw-4.5rem)/15))] font-semibold leading-[1.15] tracking-[-0.05em] lg:text-[2.125rem]">
           {site.email}
           <span
             aria-hidden="true"
@@ -47,7 +48,7 @@ function ElementeS() {
     </span>
   );
 }
-export const HeaderBar = function ({ nav, site, projectCount, brandMark }) {
+export const HeaderBar = function ({ nav, site }) {
   let n = [
       {
         label: "Home",
@@ -67,13 +68,13 @@ export const HeaderBar = function ({ nav, site, projectCount, brandMark }) {
       },
       ...nav.filter((e) => !a.includes(e.href)),
       {
-        label: "Book a call",
-        href: site.bookingUrl,
+        label: "Start a project",
+        href: "/#contact",
       },
     ],
     [m, u] = React.useState(false),
     [p, f] = React.useState(false),
-    g = Navigation.usePathname(),
+    g = Navigation.usePathname().replace(/\/$/, "") || "/",
     b = React.useRef(null),
     h = React.useRef(null);
   (React.useEffect(() => {
@@ -190,7 +191,7 @@ export const HeaderBar = function ({ nav, site, projectCount, brandMark }) {
                         aria-hidden="true"
                         className="ml-1 inline-block align-top text-[0.625rem] font-medium leading-[1.2]"
                       >
-                        {projectCount}
+                        {projects.length}
                       </span>
                     ) : null,
                   a = "/" === e.href,
@@ -304,7 +305,7 @@ export const HeaderBar = function ({ nav, site, projectCount, brandMark }) {
                               className="text-[0.3em] font-semibold tracking-[-0.02em] text-ink-0/55"
                             >
                               {"("}
-                              {projectCount}
+                              {projects.length}
                               {")"}
                             </sup>
                           ) : null}
@@ -349,7 +350,7 @@ export const HeaderBar = function ({ nav, site, projectCount, brandMark }) {
                 <p className="text-[0.75rem] font-medium tracking-[-0.04em] lg:justify-self-end lg:text-[0.875rem]">
                   {"© "}
                   {new Date().getFullYear()} {site.name}
-                  {brandMark}
+                  {site.brandMark}
                 </p>
               </div>
             </div>

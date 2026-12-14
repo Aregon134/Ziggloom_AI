@@ -1,15 +1,16 @@
 import agency from "@/content/Agency.json";
-import { FounderCard } from "@/components/FounderCard";
+import projects from "@/content/PortfolioItems.json";
 import { SmokeCanvas } from "@/components/SmokeCanvas";
-import dataTeam from "@/content/Team.json";
+
 export function HomeHero() {
+  const [project] = projects;
   return (
     <>
       <section
         aria-labelledby="hero-heading"
         className="j5buJW_variable uBJf4W_variable home-hero relative z-[1] flex flex-col bg-ink-950 px-0.5 pb-0.5 pt-[61px] sm:px-1.5 sm:pb-1.5 xl:h-[100svh] xl:min-h-[720px]"
       >
-        <div className="relative isolate flex flex-1 flex-col overflow-hidden rounded-[16px] bg-ink-0 px-[18px] pb-[35px] pt-[55px] text-ink-1000 sm:rounded-[25px] sm:px-[34px] sm:pb-10 sm:pt-12 xl:pb-[88px] xl:pt-[91px]">
+        <div className="relative isolate flex flex-1 flex-col overflow-hidden rounded-[16px] bg-ink-0 px-[18px] pb-[35px] pt-[55px] text-ink-1000 sm:rounded-[25px] sm:px-[34px] sm:pb-10 sm:pt-12 xl:pb-[52px] xl:pt-[70px]">
           <div aria-hidden="true" className="absolute inset-0 -z-10">
             <div className="hero-ground absolute inset-0" />
             <picture>
@@ -71,7 +72,7 @@ export function HomeHero() {
               <span />
             </div>
           </div>
-          <div className="grid gap-[70px] sm:gap-10 xl:grid-cols-4 xl:items-center xl:gap-0">
+          <div className="grid gap-[46px] sm:gap-10 xl:grid-cols-4 xl:items-center xl:gap-0">
             <div
               aria-hidden="true"
               className="relative w-fit pb-[4.5vw] xl:col-span-3 xl:pb-[2.6vw]"
@@ -123,36 +124,28 @@ export function HomeHero() {
               </li>
             </ul>
           </div>
-          <div className="mt-[38px] flex flex-col gap-[42px] sm:mt-11 sm:gap-10 xl:mt-auto xl:grid xl:grid-cols-4 xl:items-end xl:gap-0">
-            <div
-              className="hero-in w-full max-w-[350px] xl:order-3 xl:col-start-4 xl:max-w-none"
-              style={{ "--i": 6 }}
-            >
-              <FounderCard
-                founders={dataTeam}
-                bookingUrl="/book/"
-                brand="Ziggloom™"
-              />
-            </div>
-            <div className="flex flex-col gap-[30px] sm:gap-6 xl:contents">
-              <h1
-                id="hero-heading"
-                className="hero-in max-w-[24em] indent-[4em] text-[1.125rem] font-medium leading-[1.2] tracking-[-0.04em] sm:text-[1.375rem] xl:order-1 xl:col-span-2 xl:max-w-[20em]"
-                style={{ "--i": 5 }}
-              >
-                Premium web design by Ziggloom.{" "}
-                <span className="text-ink-1000/70">
-                  Then we scale businesses with automation.
-                </span>
+          <div className="zg-hero-base hero-in" style={{ "--i": 4 }}>
+            <div>
+              <h1 id="hero-heading">
+                Websites and Shopify stores,{" "}
+                <span>with automated follow-up for enquiries and orders.</span>
               </h1>
-              <p
-                className="hero-in text-[0.75rem] font-medium tracking-[-0.04em] text-ink-1000 sm:text-[0.875rem] xl:order-2 xl:col-start-3 xl:mr-[110px] xl:justify-self-end"
-                style={{ "--i": 5 }}
-              >
-                {"© "}
-                {2026} Ziggloom™
-              </p>
+              <div className="zg-actions">
+                <a href="#contact" className="zg-pill">
+                  Start a project
+                </a>
+                <a href="/pricing/" className="zg-link">
+                  See pricing
+                </a>
+              </div>
             </div>
+            <a href={`/portfolio/${project.id}/`} className="zg-teaser">
+              <img src={project.thumbnail} width="260" height="260" alt="" />
+              <span>
+                <small>Featured client project</small>
+                <strong>{project.title}</strong>
+              </span>
+            </a>
           </div>
         </div>
       </section>

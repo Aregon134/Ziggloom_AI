@@ -1,4 +1,3 @@
-import Image from "next/image";
 import { PricingPanel } from "@/components/PricingPanel";
 import dataModes from "@/content/Modes.json";
 export function HowWeWorkPricing() {
@@ -59,25 +58,12 @@ export function HowWeWorkPricing() {
                 </span>
               </p>
               <div className="mt-[30px] flex flex-wrap items-center gap-x-8 gap-y-5 lg:mt-[50px]">
-                <div className="flex items-center gap-3">
-                  <Image
-                    src="/images/founders/avatar-bradley-hoxha.2026-10-28.webp"
-                    alt=""
-                    width={42}
-                    height={42}
-                    sizes="42px"
-                    quality={90}
-                    className="size-[42px] rounded-full object-cover grayscale"
-                  />
-                  <div>
-                    <p className="text-[0.8125rem] font-medium tracking-[-0.04em] lg:text-[1rem]">
-                      Studio Design
-                    </p>
-                    <p className="text-[0.75rem] font-medium tracking-[-0.04em] text-ink-1000/60 lg:text-[0.875rem]">
-                      {"Designer & developer"}
-                    </p>
-                  </div>
-                </div>
+                <a
+                  className="text-base underline underline-offset-4"
+                  href="/#contact"
+                >
+                  Discuss a project
+                </a>
                 <a
                   href="/pricing"
                   className="pill inline-flex h-[30px] items-center gap-5 rounded-full bg-ink-1000 pl-3 pr-[11px] text-[0.75rem] font-semibold tracking-[-0.04em] text-[#0a0a0a]"

@@ -13,7 +13,7 @@ export function HomeLatest() {
             className="text-[2rem] font-semibold leading-[1.1] tracking-[-0.06em] lg:col-span-2 lg:text-[3.75rem]"
           >
             {"Plain answers "}
-            <span className="text-ink-0/60">from the founders.</span>
+            <span className="text-ink-0/60">from the studio.</span>
           </h2>
           <p className="max-w-[300px] text-[0.8125rem] font-medium leading-[1.4] tracking-[-0.04em] text-ink-0/60 lg:pb-2 lg:text-[1rem]">
             Websites, search and automation, explained for people running a

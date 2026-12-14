@@ -39,10 +39,14 @@ export function AboutProcess() {
                 <span className="text-ink-0/60">from first call to launch</span>
               </h2>
               <p className="mt-5 max-w-[375px] text-[0.8125rem] font-medium leading-[1.4] tracking-[-0.04em] text-ink-0/60 lg:mt-[30px] lg:text-[1rem]">
-                The same four stages of work on every project (the full
-                timeline, payments included, is on How we work). You see every
-                page planned, and approve the design before it costs anything to
-                change.
+                You approve the layout before development starts. See our{" "}
+                <a
+                  href="/how-we-work/"
+                  className="underline underline-offset-4"
+                >
+                  project timeline
+                </a>{" "}
+                for the review and payment stages.
               </p>
             </div>
           </div>
@@ -73,7 +77,7 @@ export function AboutProcess() {
                   className="size-[51px] shrink-0 rounded-[7px] object-cover"
                 />
                 <h3 className="max-w-[208px] text-[0.9375rem] font-medium leading-[1.3] tracking-[-0.04em] lg:text-[1.125rem]">
-                  The problem first, then every page planned
+                  Map the steps your customer needs to take
                 </h3>
               </div>
             </li>
@@ -100,7 +104,7 @@ export function AboutProcess() {
                   className="size-[51px] shrink-0 rounded-[7px] object-cover"
                 />
                 <h3 className="max-w-[208px] text-[0.9375rem] font-medium leading-[1.3] tracking-[-0.04em] lg:text-[1.125rem]">
-                  A design you sign off before we build
+                  Review the layout on mobile and desktop
                 </h3>
               </div>
             </li>
@@ -127,7 +131,7 @@ export function AboutProcess() {
                   className="size-[51px] shrink-0 rounded-[7px] object-cover"
                 />
                 <h3 className="max-w-[208px] text-[0.9375rem] font-medium leading-[1.3] tracking-[-0.04em] lg:text-[1.125rem]">
-                  Built in our own code, fast from day one
+                  Build the pages and connect your tools
                 </h3>
               </div>
             </li>
@@ -154,7 +158,7 @@ export function AboutProcess() {
                   className="size-[51px] shrink-0 rounded-[7px] object-cover"
                 />
                 <h3 className="max-w-[208px] text-[0.9375rem] font-medium leading-[1.3] tracking-[-0.04em] lg:text-[1.125rem]">
-                  Launched only after every check passes
+                  Test the customer journey and launch
                 </h3>
               </div>
             </li>

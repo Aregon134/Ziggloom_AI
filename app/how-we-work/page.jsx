@@ -6,7 +6,6 @@ import { HowWeWorkPricing } from "@/sections/HowWeWorkPricing";
 import dataAgency from "@/content/Agency.json";
 
 import dataNavigation from "@/content/Navigation.json";
-import dataTeam from "@/content/Team.json";
 export const metadata = {
   title: "How We Design & Build Websites | Ziggloom",
   description:
@@ -15,12 +14,7 @@ export const metadata = {
 export default function Page() {
   return (
     <>
-      <HeaderBar
-        nav={dataNavigation}
-        site={dataAgency}
-        projectCount={7}
-        brandMark="™"
-      />
+      <HeaderBar nav={dataNavigation} site={dataAgency} />
       <main id="main" className="v3 flex-1">
         <HowWeWorkHowTitle />
         <HowWeWorkPricing />
@@ -738,7 +732,7 @@ export default function Page() {
             </p>
           </div>
         </div>
-        <ContactForm site={dataAgency} founders={dataTeam} />
+        <ContactForm site={dataAgency} />
       </main>
       <Footer />
     </>

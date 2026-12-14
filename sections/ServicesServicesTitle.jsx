@@ -127,10 +127,13 @@ export function ServicesServicesTitle() {
           </p>
           <div className="max-w-[260px] text-[0.8125rem] font-medium leading-[1.4] tracking-[-0.04em] text-ink-0/60 lg:mt-1.5 lg:justify-self-end">
             <p>
-              Websites are built in Next.js and React, written in TypeScript and
-              hosted on Vercel’s global network; Shopify stores on Shopify.
-              Every one is tested on Google Lighthouse and to WCAG 2.2 AA before
-              launch.
+              We build websites with Next.js and online stores with Shopify.
+              <a
+                href="/portfolio/the-phone-cart/"
+                className="mt-4 block underline underline-offset-4"
+              >
+                See The Phone Cart project
+              </a>
             </p>
           </div>
         </div>

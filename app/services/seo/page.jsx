@@ -7,21 +7,15 @@ import { ServicesSeoServiceTitle } from "@/sections/ServicesSeoServiceTitle";
 import dataAgency from "@/content/Agency.json";
 import dataNavigation from "@/content/Navigation.json";
 
-import dataTeam from "@/content/Team.json";
 export const metadata = {
-  title: "SEO & GEO Services in Grimsby | Ziggloom",
+  title: "SEO and AI Search Services | Ziggloom",
   description:
-    "Technical SEO, local search and GEO for Grimsby and Lincolnshire businesses: found on Google, and structured so ChatGPT and Google's AI Overviews can cite you.",
+    "Technical SEO, local search and structured content to help customers discover your business in search engines and AI answers.",
 };
 export default function Page() {
   return (
     <>
-      <HeaderBar
-        nav={dataNavigation}
-        site={dataAgency}
-        projectCount={7}
-        brandMark="™"
-      />
+      <HeaderBar nav={dataNavigation} site={dataAgency} />
       <main id="main" className="v3 flex-1">
         <ServicesSeoServiceTitle />
         <ServicesSeoPricing />
@@ -160,17 +154,17 @@ export default function Page() {
                 </li>
                 <li>
                   <a
-                    href="/web-design-grimsby"
+                    href="/services/web-design/"
                     className="text-[1rem] font-medium tracking-[-0.04em] underline decoration-ink-0/25 underline-offset-[4px] transition-colors duration-200 hover:decoration-ink-0 lg:text-[1.125rem]"
                   >
-                    Web design in Grimsby
+                    Web design and development
                   </a>
                 </li>
               </ul>
             </div>
           </section>
         </div>
-        <ContactForm site={dataAgency} founders={dataTeam} />
+        <ContactForm site={dataAgency} />
       </main>
       <Footer />
     </>

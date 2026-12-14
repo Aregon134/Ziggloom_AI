@@ -1,24 +1,29 @@
 import { Footer } from "@/sections/Footer";
 import { HeaderBar } from "@/components/HeaderBar";
-import { PortfolioProjectsTitle } from "@/sections/PortfolioProjectsTitle";
-import dataAgency from "@/content/Agency.json";
-import dataNavigation from "@/content/Navigation.json";
+import { PortfolioCards } from "@/sections/PortfolioCards";
+import agency from "@/content/Agency.json";
+import navigation from "@/content/Navigation.json";
+
 export const metadata = {
-  title: "Web Design Portfolio, Lincolnshire | Ziggloom",
+  title: "Client Projects | Ziggloom",
   description:
-    "Websites from a founder-led agency in Grimsby: a live client site in Cleethorpes and concept projects, each labelled for what it is, with the decisions written up.",
+    "Explore Ziggloom’s client work, including Shopify design and development for The Phone Cart, an Indian phone accessories store.",
 };
-export default function Page() {
+
+export default function Portfolio() {
   return (
     <>
-      <HeaderBar
-        nav={dataNavigation}
-        site={dataAgency}
-        projectCount={7}
-        brandMark="™"
-      />
-      <main id="main" className="v3 flex-1">
-        <PortfolioProjectsTitle />
+      <HeaderBar nav={navigation} site={agency} />
+      <main id="main" className="v3 flex-1 zg-paper zg-index">
+        <div className="zg-index-head">
+          <h1>
+            Projects<span>.</span>
+          </h1>
+          <a href="/#contact" className="zg-link">
+            Start a project
+          </a>
+        </div>
+        <PortfolioCards />
       </main>
       <Footer />
     </>

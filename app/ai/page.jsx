@@ -11,21 +11,15 @@ import dataAgency from "@/content/Agency.json";
 
 import dataItems from "@/content/Items.json";
 import dataNavigation from "@/content/Navigation.json";
-import dataTeam from "@/content/Team.json";
 export const metadata = {
-  title: "AI Automation Agency in Grimsby & the UK | Ziggloom",
+  title: "AI and Workflow Automation | Ziggloom",
   description:
-    "AI receptionists, speed-to-lead, CRMs, reviews and admin automation for businesses in your local market and beyond. Book a free automation audit.",
+    "Explore AI receptionists, lead follow-up, CRM connections and booking reminders for your business.",
 };
 export default function Page() {
   return (
     <>
-      <HeaderBar
-        nav={dataNavigation}
-        site={dataAgency}
-        projectCount={7}
-        brandMark="™"
-      />
+      <HeaderBar nav={dataNavigation} site={dataAgency} />
       <main id="main" className="v3 flex-1">
         <AiAiTitle />
         <AiCost />
@@ -925,7 +919,7 @@ export default function Page() {
             </div>
           </section>
         </div>
-        <ContactForm site={dataAgency} founders={dataTeam} />
+        <ContactForm site={dataAgency} />
       </main>
       <Footer />
     </>

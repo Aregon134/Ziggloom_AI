@@ -338,7 +338,7 @@ function Elementk({ scene }) {
           <Elementi k="sm-field sm-outline" l={7} t={7} r={7} h={11.5} />
           <Elementi k="sm-lens" l={11.5} t={10.8} w={4} h={4} />
           <Elementi k="sm-wipe sm-txt" l={18.5} t={10.9} fs={3.3} d={0.2}>
-            {"web design grimsby"}
+            {"web design studio"}
           </Elementi>
           {[0, 1].map((s) => (
             <Elementi

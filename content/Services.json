@@ -1,7 +1,7 @@
 [
   {
     "title": "Web design and development",
-    "line": "Custom sites, designed in-house and custom-built in Next.js. Essential goes live in 5 working days.",
+    "line": "Plan the route from a first visit to an enquiry. We design the pages, build them in Next.js and set up search and contact forms.",
     "tags": [
       "Designed in-house",
       "Custom-built in Next.js",
@@ -21,7 +21,7 @@
   },
   {
     "title": "Shopify and e-commerce",
-    "line": "Custom Shopify stores from our studio, built for speed. You manage your products and orders yourself.",
+    "line": "Give customers a clear path from collection to checkout. We set up your theme, product catalogue, payments and order emails.",
     "tags": [
       "Custom Shopify design",
       "Up to 50 products loaded",
@@ -40,7 +40,7 @@
   },
   {
     "title": "SEO and GEO",
-    "line": "Found on Google, and structured so ChatGPT and Google’s AI answers can understand you and recommend you.",
+    "line": "Help people find your services with clearer page structure, local listings and answers to common buying questions.",
     "tags": [
       "Google Business Profile",
       "Local SEO",
@@ -60,7 +60,7 @@
   },
   {
     "title": "AI and workflow automation",
-    "line": "AI receptionists and chat, CRMs, follow-ups, reminders and review requests that run on their own.",
+    "line": "Route enquiries to your CRM, follow up on missed calls and remind customers about upcoming appointments.",
     "tags": [
       "AI receptionist",
       "AI website assistant",
@@ -80,7 +80,7 @@
   },
   {
     "title": "Email and SMS marketing",
-    "line": "Campaigns, and automated welcome, birthday and win-back messages, designed to match your site. Automated messages on Scale.",
+    "line": "Send a welcome message after signup, follow up after a purchase and invite past customers back.",
     "tags": [
       "Campaigns",
       "Welcome messages",
@@ -99,7 +99,7 @@
   },
   {
     "title": "Branding and ad creative",
-    "line": "Logos and full brand kits, copywriting, and static and video ads made in software from your own photos and products.",
+    "line": "Give your website, packaging and ads a consistent look with a logo, a brand kit and campaign artwork.",
     "tags": [
       "Logo",
       "Brand Starter",
@@ -120,7 +120,7 @@
   },
   {
     "title": "Hosting and care",
-    "line": "Everything that keeps your site online, fast and safe after launch, on one monthly plan. For sites built in our own code.",
+    "line": "Keep your website up to date with monitoring, backups, security updates and a monthly allowance for changes.",
     "tags": [
       "Hosting",
       "Uptime monitoring",

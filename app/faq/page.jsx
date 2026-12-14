@@ -4,21 +4,15 @@ import { HeaderBar } from "@/components/HeaderBar";
 import dataAgency from "@/content/Agency.json";
 
 import dataNavigation from "@/content/Navigation.json";
-import dataTeam from "@/content/Team.json";
 export const metadata = {
-  title: "Web Design & SEO Questions Answered | Ziggloom",
+  title: "Frequently Asked Questions | Ziggloom",
   description:
-    "Straight answers on web design in Grimsby: timelines, ownership, handover, monthly plans, SEO and what we need from you before a build starts.",
+    "Find answers about website costs, timelines, ownership, support, search and what to prepare before a project starts.",
 };
 export default function Page() {
   return (
     <>
-      <HeaderBar
-        nav={dataNavigation}
-        site={dataAgency}
-        projectCount={7}
-        brandMark="™"
-      />
+      <HeaderBar nav={dataNavigation} site={dataAgency} />
       <main id="main" className="v3 flex-1">
         <div className="flow-root bg-ink-950 px-gutter pt-[140px] text-ink-0 lg:pt-[318px]">
           <h1
@@ -276,7 +270,7 @@ export default function Page() {
                       }
                     >
                       <h3 className="text-[0.9375rem] font-medium leading-[1.3] tracking-[-0.04em] lg:text-[1.125rem]">
-                        How much does a website cost in Grimsby?
+                        How much does a website cost?
                       </h3>
                       <span
                         aria-hidden="true"
@@ -825,8 +819,8 @@ export default function Page() {
                     </summary>
                     <div className="faq-answer px-5 pb-5 lg:px-[26px] lg:pb-[26px]">
                       <p className="max-w-[62ch] text-[0.8125rem] font-medium leading-[1.4] tracking-[-0.04em] text-ink-0/60 lg:text-[0.9375rem]">
-                        Taxes confirmed in your proposal. We’re not VAT
-                        registered.
+                        We confirm any applicable taxes in your written
+                        proposal.
                       </p>
                     </div>
                   </details>
@@ -991,7 +985,7 @@ export default function Page() {
                       }
                     >
                       <h3 className="text-[0.9375rem] font-medium leading-[1.3] tracking-[-0.04em] lg:text-[1.125rem]">
-                        Do you work outside Grimsby?
+                        Can we work together remotely?
                       </h3>
                       <span
                         aria-hidden="true"
@@ -1011,11 +1005,10 @@ export default function Page() {
                     </summary>
                     <div className="faq-answer px-5 pb-5 lg:px-[26px] lg:pb-[26px]">
                       <p className="max-w-[62ch] text-[0.8125rem] font-medium leading-[1.4] tracking-[-0.04em] text-ink-0/60 lg:text-[0.9375rem]">
-                        Yes. We’re based in Grimsby and work with businesses
-                        across the UK, as well as Cleethorpes, Humberston,
-                        Immingham, Scunthorpe, Louth and Hull. Everything can be
-                        done online, and we’re always happy to meet local
-                        businesses in person.
+                        Yes. We can plan the site, review designs and walk
+                        through the finished build online. Tell us your time
+                        zone when you request a call so we can find a time that
+                        works.
                       </p>
                     </div>
                   </details>
@@ -1768,7 +1761,7 @@ export default function Page() {
             </div>
           </section>
         </div>
-        <ContactForm site={dataAgency} founders={dataTeam} />
+        <ContactForm site={dataAgency} />
       </main>
       <Footer />
     </>

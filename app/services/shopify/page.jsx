@@ -7,21 +7,15 @@ import { ServicesShopifyServiceTitle } from "@/sections/ServicesShopifyServiceTi
 import dataAgency from "@/content/Agency.json";
 import dataNavigation from "@/content/Navigation.json";
 
-import dataTeam from "@/content/Team.json";
 export const metadata = {
-  title: "Shopify Developer in Grimsby | Ziggloom",
+  title: "Shopify Design and Development | Ziggloom",
   description:
-    "Custom Shopify stores from our studio in Grimsby, for shops across Lincolnshire and the UK: designed for your brand, built for speed, £4,450 fixed.",
+    "Plan a custom Shopify store with Ziggloom, see our work for The Phone Cart and compare what’s included in a Commerce project.",
 };
 export default function Page() {
   return (
     <>
-      <HeaderBar
-        nav={dataNavigation}
-        site={dataAgency}
-        projectCount={7}
-        brandMark="™"
-      />
+      <HeaderBar nav={dataNavigation} site={dataAgency} />
       <main id="main" className="v3 flex-1">
         <ServicesShopifyServiceTitle />
         <ServicesShopifyPricing />
@@ -178,7 +172,7 @@ export default function Page() {
             </div>
           </section>
         </div>
-        <ContactForm site={dataAgency} founders={dataTeam} />
+        <ContactForm site={dataAgency} />
       </main>
       <Footer />
     </>

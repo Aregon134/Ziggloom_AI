@@ -30,7 +30,7 @@ export function AiAiTitle() {
                 strokeLinecap="round"
               />
             </svg>
-            Grimsby and the UK
+            Workflow automation
           </p>
           <p className="indent-[4.1em] text-[1.5rem] font-medium leading-[1.2] tracking-[-0.04em] lg:col-span-2 lg:text-[1.875rem]">
             <span className="sr-only">
