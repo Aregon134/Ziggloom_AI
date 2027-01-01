@@ -31,8 +31,7 @@ export function HomeWork() {
               </p>
             </div>
             <p className="mt-5 max-w-[299px] text-[0.8125rem] font-medium leading-[1.4] tracking-[-0.04em] text-ink-0/60 lg:mt-16 lg:pl-10 lg:text-[1rem]">
-              A coaching website for Rahul Fitness and a video-editing portfolio
-              for our co-founder Ayush Kumar.
+              Explore client websites, studio work and interactive concepts. Open a project to see how it works.
             </p>
           </div>
           <ol className="mt-[30px] grid gap-x-2 gap-y-6 md:grid-cols-2 lg:mt-[90px]">
